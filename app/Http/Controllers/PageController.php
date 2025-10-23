@@ -1,7 +1,5 @@
 <?php
-
 namespace App\Http\Controllers;
-
 use Illuminate\Http\Request;
 
 class PageController extends Controller
@@ -24,11 +22,9 @@ class PageController extends Controller
 
     public function dashboard(Request $request) {
         $username = $request->session()->get('username');
-
         if (!$username) {
             return redirect('/');
         }
-
         return view('dashboard', compact('username'));
     }
 
@@ -41,10 +37,8 @@ class PageController extends Controller
             ['nama' => 'OBH Combi', 'stok' => 10, 'harga' => 12000, 'gambar' => 'obh-combi.jpeg'],
             ['nama' => 'Sanmol Sirup', 'stok' => 15, 'harga' => 7000, 'gambar' => 'sanmol.jpg'],
         ];
-
         return view('pengelolaan', compact('obat'));
     }
-
 
     public function profile(Request $request) {
         $username = $request->session()->get('username');
