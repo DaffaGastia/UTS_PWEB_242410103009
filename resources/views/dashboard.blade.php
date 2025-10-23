@@ -16,7 +16,7 @@
                     <span class="stats-icon">💊</span>
                 </div>
                 <h5 class="stats-title">Total Obat</h5>
-                <h2 class="stats-number">125</h2>
+                <h2 class="stats-number">5</h2>
                 <p class="stats-desc">Obat Tersedia di Stok</p>
                 <div class="card-corner"></div>
             </div>
@@ -29,7 +29,7 @@
                     <span class="stats-icon">📦</span>
                 </div>
                 <h5 class="stats-title">Stok Hampir Habis</h5>
-                <h2 class="stats-number">8</h2>
+                <h2 class="stats-number">2</h2>
                 <p class="stats-desc">Butuh Restock</p>
                 <div class="card-corner"></div>
             </div>
@@ -55,7 +55,7 @@
                     <span class="stats-icon">👨‍⚕️</span>
                 </div>
                 <h5 class="stats-title">Jumlah Supplier</h5>
-                <h2 class="stats-number">5</h2>
+                <h2 class="stats-number">2</h2>
                 <p class="stats-desc">Partner Aktif</p>
                 <div class="card-corner"></div>
             </div>
