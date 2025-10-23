@@ -34,15 +34,15 @@
 
             <div class="profile-stats">
                 <div class="profile-stat">
-                    <div class="profile-stat-value">125</div>
+                    <div class="profile-stat-value">5</div>
                     <div class="profile-stat-label">Total Obat</div>
                 </div>
                 <div class="profile-stat">
-                    <div class="profile-stat-value">324</div>
+                    <div class="profile-stat-value">3</div>
                     <div class="profile-stat-label">Transaksi</div>
                 </div>
                 <div class="profile-stat">
-                    <div class="profile-stat-value">5</div>
+                    <div class="profile-stat-value">2</div>
                     <div class="profile-stat-label">Supplier</div>
                 </div>
             </div>
